@@ -8,7 +8,6 @@ La programación reactiva se basa en los siguientes conceptos claves:
 
 **+ Reacción.-** se basa en el concepto de reacción, que es la capacidad de responder a los cambios en los datos. Esto permite que la programación sea más reactiva y adaptable. 
 
-- Realizar consulta sobre programación reactiva.
 
 
 **- Manifiesto reactivo**
