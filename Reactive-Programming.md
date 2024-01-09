@@ -33,10 +33,49 @@ Los sistemas grandes están compuestos de otros más pequeños y por lo tanto de
 
 **- Patrón Observer**
 
-**- Ventajas / Desventajas**
+El patrón observador (observer) es un patrón de diseño que permite a un objeto, llamado sujeto, notificar a otros objetos, llamados observadores, de cualquier cambio en su estado. Los observadores pueden suscribirse y dar de baja de la suscripción del sujeto en cualquier momento.
+
+En programación reactiva, el patrón observador se utiliza para implementar flujos de datos asíncronos. Un sujeto representa un flujo de datos, y los observadores representan los componentes que consumen los datos del flujo. Cuando el sujeto cambia, notifica a sus observadores, que pueden procesar los datos actualizados.
+
+**- Ventajas**
+
+**Mejor rendimiento:** Los sistemas reactivos pueden proporcionar un mejor rendimiento que los sistemas tradicionales, ya que pueden responder a los eventos de forma inmediata. Esto se debe a que los sistemas reactivos utilizan flujos de datos asíncronos, que permiten a los sistemas reaccionar a los eventos sin bloquearse.
+
+**Mayor escalabilidad:** Los sistemas reactivos pueden escalar para satisfacer las demandas crecientes de rendimiento y capacidad. Esto se debe a que los sistemas reactivos son naturalmente distribuidos, lo que significa que pueden dividirse en múltiples componentes que pueden ejecutarse en diferentes máquinas.
+
+**Mayor confiabilidad:** Los sistemas reactivos pueden ser más confiables que los sistemas tradicionales, ya que pueden recuperarse de los fallos de forma rápida y sin interrumpir el servicio. Esto se debe a que los sistemas reactivos utilizan patrones de diseño que facilitan la detección y la recuperación de fallos.
+
+**Mayor facilidad de mantenimiento:** Los sistemas reactivos pueden ser más fáciles de mantener que los sistemas tradicionales, ya que son más modulares y tienen una menor dependencia de los estados globales.
+
+**- Desventajas**
+
+**Mayor complejidad: **La programación reactiva puede ser más compleja que la programación tradicional, ya que requiere un mayor conocimiento de los flujos de datos asíncronos y de los patrones de diseño que se utilizan en la programación reactiva.
+
+**Mayor costo en memoria:** Los sistemas reactivos pueden requerir más memoria que los sistemas tradicionales, ya que necesitan almacenar los datos de los flujos de datos.
+
+**Mayor dificultad de depuración:** La depuración de sistemas reactivos puede ser más difícil que la depuración de sistemas tradicionales, ya que los sistemas reactivos pueden ser más complejos y tienen una menor dependencia de los estados globales.
 
 **- Frameworks reactivos**
 
+**RxJava:** es un framework de programación reactiva para Java y Kotlin. Es uno de los frameworks de programación reactiva más populares y se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+
+**RxJS:**  es un framework de programación reactiva para JavaScript. Es un framework muy popular para el desarrollo de aplicaciones web y móviles.
+
+**Reactor:** es un framework de programación reactiva para Java y Kotlin. Es un framework potente y flexible que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+
+**Akka:** es un framework de programación reactiva para Scala y Java. Es un framework potente y escalable que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+
+**Elm:**  un lenguaje de programación funcional diseñado específicamente para la programación reactiva. Es un lenguaje potente y conciso que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+
 **- Operadores**
 
+* Create: Este operador se utiliza para crear un nuevo flujo de datos a partir de una secuencia de datos.
+* From: Este operador se utiliza para crear un nuevo flujo de datos a partir de un objeto iterable.
+* FromEvent: Este operador se utiliza para crear un nuevo flujo de datos a partir de un evento.
+* Map: Este operador se utiliza para transformar los datos de un flujo de datos de un tipo a otro.
+* Filter: Este operador se utiliza para filtrar los datos de un flujo de datos.
+* Reduce: Este operador se utiliza para reducir los datos de un flujo de datos a un solo valor.
+* Merge: Este operador se utiliza para combinar dos o más flujos de datos en un solo flujo de datos.
+
 **Elaborar ejemplo sencillo en donde se use la Programación reactiva** 
+Pendiente
