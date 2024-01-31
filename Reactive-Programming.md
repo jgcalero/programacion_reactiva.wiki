@@ -57,15 +57,15 @@ En programación reactiva, el patrón observador se utiliza para implementar flu
 
 **- Frameworks reactivos**
 
-**RxJava:** es un framework de programación reactiva para Java y Kotlin. Es uno de los frameworks de programación reactiva más populares y se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+**_+ RxJava:_** es un framework de programación reactiva para Java y Kotlin. Es uno de los frameworks de programación reactiva más populares y se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
 
-**RxJS:**  es un framework de programación reactiva para JavaScript. Es un framework muy popular para el desarrollo de aplicaciones web y móviles.
+**_+ RxJS:_**  es un framework de programación reactiva para JavaScript. Es un framework muy popular para el desarrollo de aplicaciones web y móviles.
 
-**Reactor:** es un framework de programación reactiva para Java y Kotlin. Es un framework potente y flexible que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+**_+ Reactor:_** es un framework de programación reactiva para Java y Kotlin. Es un framework potente y flexible que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
 
-**Akka:** es un framework de programación reactiva para Scala y Java. Es un framework potente y escalable que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+**_+ Akka:_** es un framework de programación reactiva para Scala y Java. Es un framework potente y escalable que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
 
-**Elm:**  un lenguaje de programación funcional diseñado específicamente para la programación reactiva. Es un lenguaje potente y conciso que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
+**_+ Elm:_**  un lenguaje de programación funcional diseñado específicamente para la programación reactiva. Es un lenguaje potente y conciso que se utiliza en una amplia gama de aplicaciones, desde aplicaciones web y móviles hasta sistemas de tiempo real.
 
 **- Operadores**
 
