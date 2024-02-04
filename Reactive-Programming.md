@@ -1,5 +1,6 @@
 ### PROGRAMACIÓN REACTIVA
-La programación reactiva es un paradigma de programación que tiene un enfoque que escribe el código en el flujo de datos. este flujo de datos puede ser finito como una lista de números o infinito como una secuencia de eventos.
+La programación reactiva es un paradigma de programación que tiene un enfoque que escribe el código en el flujo de datos, este flujo de datos puede ser finito como una lista de números o infinito como una secuencia de eventos.
+
 La programación reactiva se basa en los siguientes conceptos claves:
 
 **+ Asincronía.-** se basa en el uso de llamadas asíncronas, lo que significa que las operaciones no bloquean el hilo de ejecución actual. Esto permite que  la programación reactiva sea escalable y eficiente.
